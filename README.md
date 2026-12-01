@@ -117,14 +117,14 @@ This repository contains my own learning notes, technical summaries, and impleme
 
 All credit for the original course content belongs to its respective creator.
 
-## 10. References
+<!-- ## 10. References
 
 - [Original YouTube Course](https://youtu.be/XzjSx7u9mGw)
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
 - [Pydantic AI Documentation](https://ai.pydantic.dev/)
 - [Supabase Documentation](https://supabase.com/docs)
 - [Gmail API Documentation](https://developers.google.com/gmail/api)
-- [Docker Documentation](https://docs.docker.com/)
+- [Docker Documentation](https://docs.docker.com/) -->
 
 ---
 
