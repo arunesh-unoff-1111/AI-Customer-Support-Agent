@@ -105,7 +105,7 @@ Customer Email → Gmail API → Background Poller → Supabase → AI Classific
 - Scalable background job processing
 - Authentication and application security
 
-## 9. Credits & Acknowledgements
+<!-- ## 9. Credits & Acknowledgements
 
 This project is based on concepts and practical learnings from:
 
@@ -115,7 +115,7 @@ This project is based on concepts and practical learnings from:
 
 This repository contains my own learning notes, technical summaries, and implementation journey. It is not an official repository or a reproduction of the original course.
 
-All credit for the original course content belongs to its respective creator.
+All credit for the original course content belongs to its respective creator. -->
 
 <!-- ## 10. References
 
